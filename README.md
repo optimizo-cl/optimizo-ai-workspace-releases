@@ -6,6 +6,7 @@ y te muestra «Nueva versión · Reiniciar» (si no reinicias, se instala al cer
 ## Descargar
 
 - **Mac (Apple Silicon):** [OptimizoAIWorkspace-mac-arm64.dmg](https://github.com/optimizo-cl/optimizo-ai-workspace-releases/releases/latest/download/OptimizoAIWorkspace-mac-arm64.dmg)
+- **Mac con Intel (macOS 13 o más nuevo):** [OptimizoAIWorkspace-mac-x64.dmg](https://github.com/optimizo-cl/optimizo-ai-workspace-releases/releases/latest/download/OptimizoAIWorkspace-mac-x64.dmg)
 - **Windows:** [OptimizoAIWorkspace-windows-x64.exe](https://github.com/optimizo-cl/optimizo-ai-workspace-releases/releases/latest/download/OptimizoAIWorkspace-windows-x64.exe)
 - **Linux (Ubuntu, Debian, Mint, Pop!_OS…):** [OptimizoAIWorkspace-linux-amd64.deb](https://github.com/optimizo-cl/optimizo-ai-workspace-releases/releases/latest/download/OptimizoAIWorkspace-linux-amd64.deb)
 - **Linux (cualquier distro):** [OptimizoAIWorkspace-linux-x86_64.AppImage](https://github.com/optimizo-cl/optimizo-ai-workspace-releases/releases/latest/download/OptimizoAIWorkspace-linux-x86_64.AppImage)
